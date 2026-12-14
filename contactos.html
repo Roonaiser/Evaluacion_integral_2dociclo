@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos AleGaVR</title>
+    <link rel="icon" href="img/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- abajo iconos, arriba bootsrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg nav-alega sticky-top" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">AleGaVR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contactos.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- DESDE DONDE INICIA EL NAV, HASTA DONDE TERMINA, REPRESENTA LA BARRA DE NAVEGACION -->
+
+    <main>
+        <section class="container py-5">
+            <div class="text-center mb-5">
+                <h1 class="text-uppercase fw-bold">Contáctanos</h1>
+                <p class="lead">¿Quieres probar un visor o tienes dudas sobre nuestros modelos? Escríbenos.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <div class="izq p-4 h-100">
+                        <!-- abajo, el título del formulario con su popover de ayuda -->
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h2 class="fw-bold mb-0">Envíanos un mensaje</h2>
+                            <button type="button" class="btn btn-outline-info btn-sm" data-bs-toggle="popover" data-bs-placement="left"
+                                data-bs-title="Ayuda" data-bs-content="Todos los campos son obligatorios. Te respondemos en menos de 24 horas.">
+                                <i class="bi bi-question-circle"></i> Ayuda
+                            </button>
+                        </div>
+                        <form class="row g-3 needs-validation" novalidate>
+                            <div class="col-md-6">
+                                <label for="nombre" class="form-label">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombre" placeholder="Ej. Juan Pérez" required>
+                                <div class="invalid-feedback">Ingresa tu nombre.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo" placeholder="nombre@dominio.com" required>
+                                <div class="invalid-feedback">Ingresa un correo válido.</div>
+                            </div>
+                            <div class="col-12">
+                                <label for="motivo" class="form-label">Motivo de contacto</label>
+                                <button type="button" class="btn btn-link btn-sm p-0 ms-1 text-info align-baseline" data-bs-toggle="popover" data-bs-placement="top"
+                                    data-bs-title="¿Qué motivo elijo?" data-bs-content="Elige “Soporte técnico” si ya tienes un visor con algún problema, y “Comprar un visor” si quieres asesoría antes de comprar.">
+                                    <i class="bi bi-info-circle"></i>
+                                </button>
+                                <select class="form-select" id="motivo" required>
+                                    <option value="" selected disabled>Selecciona una opción</option>
+                                    <option>Comprar un visor</option>
+                                    <option>Soporte técnico</option>
+                                    <option>Otro</option>
+                                </select>
+                                <div class="invalid-feedback">Selecciona un motivo.</div>
+                            </div>
+                            <div class="col-12">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí" required></textarea>
+                                <div class="invalid-feedback">Escribe tu mensaje.</div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="terminos" required>
+                                    <label class="form-check-label" for="terminos">Acepto los términos y condiciones</label>
+                                    <div class="invalid-feedback">Debes aceptar los términos.</div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-info"><i class="bi bi-send-fill"></i> Enviar consulta</button>
+                                <button type="reset" class="btn btn-outline-danger">Limpiar</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="izq p-4 h-100">
+                        <h2 class="fw-bold mb-4">Información</h2>
+                        <p>Visítanos en nuestra tienda y prueba cualquier modelo antes de comprarlo.</p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-geo-alt-fill text-info"></i> <strong>Dirección:</strong> Av. Primavera 1550, Lima</li>
+                            <li class="mb-2"><i class="bi bi-telephone-fill text-info"></i> <strong>Teléfono:</strong> (01) 555-0123</li>
+                            <li class="mb-2"><i class="bi bi-envelope-fill text-info"></i> <strong>Correo:</strong> contacto@alegavr.pe</li>
+                        </ul>
+                        <!-- abajo empieza la tabla de horarios -->
+                        <h3 class="fs-6 fw-bold"><i class="bi bi-clock-fill text-info"></i> Horario de atención</h3>
+                        <div class="table-responsive">
+                            <table class="table table-sm table-striped align-middle" data-bs-theme="dark">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Día</th>
+                                        <th scope="col">Horario</th>
+                                        <th scope="col">Estado</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Lun – Vie</td>
+                                        <td>10:00 – 20:00</td>
+                                        <td><span class="badge text-bg-success">Abierto</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sábado</td>
+                                        <td>10:00 – 18:00</td>
+                                        <td><span class="badge text-bg-success">Abierto</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>24 y 31 dic</td>
+                                        <td>10:00 – 13:00</td>
+                                        <td><span class="badge text-bg-warning">Horario especial</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Domingo</td>
+                                        <td>—</td>
+                                        <td><span class="badge text-bg-danger">Cerrado</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <!-- arriba termina la tabla de horarios -->
+                        <img src="img/carrusel2.webp" class="img-fluid rounded mt-2" alt="Personas probando visores de realidad virtual">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- abajo empieza el modal de confirmación: solo aparece si el formulario está bien llenado -->
+        <div class="modal fade" id="modal-enviado" tabindex="-1" aria-labelledby="titulo-enviado" aria-hidden="true" data-bs-theme="dark">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="titulo-enviado"><i class="bi bi-check-circle-fill text-success"></i> ¡Mensaje enviado!</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="mb-0">Gracias, <strong id="nombre-enviado"></strong>. Recibimos tu consulta y te responderemos en menos de 24 horas al correo que nos indicaste.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-info" data-bs-dismiss="modal">Entendido</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- arriba termina el modal -->
+    </main>
+
+    <footer class="nav-alega py-4">
+        <div class="container text-center">
+            <p>© 2026 AleGaVR — Todos los derechos reservados</p>
+            <a href="index.html" class="btn btn-outline-info btn-sm">Inicio</a>
+            <a href="nosotros.html" class="btn btn-outline-info btn-sm">Nosotros</a>
+            <a href="tienda.html" class="btn btn-outline-info btn-sm">Tienda</a>
+            <a href="contactos.html" class="btn btn-outline-info btn-sm">Contacto</a>
+            <a href="blog.html" class="btn btn-outline-info btn-sm">Blog</a>
+            <a href="noticias.html" class="btn btn-outline-info btn-sm">Noticias</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+
+    <!-- este script hace dos cosas: activa los popovers y valida el formulario -->
+    <script>
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]');
+        const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl));
+
+        (() => {
+            'use strict';
+            const forms = document.querySelectorAll('.needs-validation');
+            Array.from(forms).forEach(form => {
+                form.addEventListener('submit', event => {
+                    event.preventDefault();
+                    if (!form.checkValidity()) {
+                        // si falta algo: no se envía y se pintan en rojo los campos mal llenados
+                        event.stopPropagation();
+                        form.classList.add('was-validated');
+                    } else {
+                        // si todo está bien: se muestra el modal con el nombre y se limpia el formulario
+                        document.getElementById('nombre-enviado').textContent = document.getElementById('nombre').value;
+                        bootstrap.Modal.getOrCreateInstance('#modal-enviado').show();
+                        form.reset();
+                        form.classList.remove('was-validated');
+                    }
+                }, false);
+            });
+        })();
+    </script>
+
+</body>
+
+</html>

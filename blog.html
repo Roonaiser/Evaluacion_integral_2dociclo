@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog AleGaVR</title>
+    <link rel="icon" href="img/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- abajo iconos, arriba bootsrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg nav-alega sticky-top" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">AleGaVR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- DESDE DONDE INICIA EL NAV, HASTA DONDE TERMINA, REPRESENTA LA BARRA DE NAVEGACION -->
+
+    <main>
+        <!-- abajo empieza el encabezado -->
+        <section class="container text-center py-5">
+            <h1 class="text-uppercase fw-bold">Blog AleGaVR</h1>
+            <p class="lead">Guías, juegos y consejos para sacarle el máximo a la realidad virtual.</p>
+        </section>
+        <!-- arriba termina el encabezado -->
+
+        <div class="container pb-5">
+            <div class="row g-4">
+
+                <!-- abajo empiezan los artículos (columna izquierda) -->
+                <div class="col-lg-8">
+                    <h2 class="fs-4 fw-bold mb-4">Últimas entradas</h2>
+
+                    <!-- abajo empieza el artículo 1 -->
+                    <article id="articulo-1" class="card izq mb-4 overflow-hidden" data-bs-theme="dark">
+                        <div class="row g-0">
+                            <div class="col-md-4">
+                                <img src="img/blog1.webp" class="img-fluid h-100 object-fit-cover" alt="Joven probando un visor de realidad virtual con controles">
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <span class="badge text-bg-info mb-2">Guías de compra</span>
+                                    <h3 class="card-title fs-5 fw-bold">Cómo elegir tu primer visor de realidad virtual</h3>
+                                    <p class="card-text">Resolución, peso, batería y comodidad: te explicamos qué mirar antes de comprar para no gastar de más ni quedarte corto.</p>
+                                    <p class="card-text"><small class="text-body-secondary"><i class="bi bi-calendar3"></i> 2 de diciembre de 2026 · <i class="bi bi-clock"></i> 5 min de lectura</small></p>
+                                    <div class="collapse" id="mas-articulo-1">
+                                        <p class="card-text">Si es tu primera vez, empieza por un visor ligero como el Alega Lite: es cómodo para sesiones largas y fácil de configurar. Si ya juegas seguido o quieres la mejor imagen, el Alega Pro con resolución 8K marca la diferencia. Y si no quieres cables, el Alega Air es el más libre de los tres.</p>
+                                    </div>
+                                    <button class="btn btn-info btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#mas-articulo-1" aria-expanded="false" aria-controls="mas-articulo-1"><i class="bi bi-book"></i> Leer artículo completo</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- arriba termina el artículo 1 -->
+
+                    <!-- abajo empieza el artículo 2 -->
+                    <article id="articulo-2" class="card izq mb-4 overflow-hidden" data-bs-theme="dark">
+                        <div class="row g-0">
+                            <div class="col-md-4">
+                                <img src="img/blog2.webp" class="img-fluid h-100 object-fit-cover" alt="Hombre con visor y controles en una sala">
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <span class="badge text-bg-info mb-2">Juegos</span>
+                                    <h3 class="card-title fs-5 fw-bold">5 juegos para estrenar tu Alega Pro</h3>
+                                    <p class="card-text">De aventuras a deportes: una selección de experiencias para aprovechar la calidad 8K desde el primer día.</p>
+                                    <p class="card-text"><small class="text-body-secondary"><i class="bi bi-calendar3"></i> 25 de noviembre de 2026 · <i class="bi bi-clock"></i> 4 min de lectura</small></p>
+                                    <div class="collapse" id="mas-articulo-2">
+                                        <p class="card-text">Recomendamos empezar con un juego de exploración tranquila para acostumbrarte al movimiento, y luego pasar a deportes y ritmo. Los juegos multijugador son ideales para el Pack Alega Dúo, porque pueden jugar dos personas en la misma sala.</p>
+                                    </div>
+                                    <button class="btn btn-info btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#mas-articulo-2" aria-expanded="false" aria-controls="mas-articulo-2"><i class="bi bi-book"></i> Leer artículo completo</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- arriba termina el artículo 2 -->
+
+                    <!-- abajo empieza el artículo 3 -->
+                    <article id="articulo-3" class="card izq mb-4 overflow-hidden" data-bs-theme="dark">
+                        <div class="row g-0">
+                            <div class="col-md-4">
+                                <img src="img/blog3.webp" class="img-fluid h-100 object-fit-cover" alt="Primer plano de un hombre con su visor de realidad virtual puesto">
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <span class="badge text-bg-info mb-2">Mantenimiento</span>
+                                    <h3 class="card-title fs-5 fw-bold">Cuidados básicos para que tu visor dure más</h3>
+                                    <p class="card-text">Limpieza de lentes, carga de batería y almacenamiento: tres hábitos simples que alargan la vida de tu equipo.</p>
+                                    <p class="card-text"><small class="text-body-secondary"><i class="bi bi-calendar3"></i> 18 de noviembre de 2026 · <i class="bi bi-clock"></i> 3 min de lectura</small></p>
+                                    <div class="collapse" id="mas-articulo-3">
+                                        <p class="card-text">Limpia los lentes solo con un paño de microfibra seco, nunca con alcohol. No dejes el visor al sol: la luz directa en los lentes puede dañar la pantalla. Y guárdalo con la batería entre 40% y 80% si no lo vas a usar por varios días.</p>
+                                    </div>
+                                    <button class="btn btn-info btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#mas-articulo-3" aria-expanded="false" aria-controls="mas-articulo-3"><i class="bi bi-book"></i> Leer artículo completo</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- arriba termina el artículo 3 -->
+                </div>
+                <!-- arriba terminan los artículos -->
+
+                <!-- abajo empieza la barra lateral (sidebar) -->
+                <aside class="col-lg-4">
+                    <div class="sticky-top menu-lateral">
+
+                        <!-- bloque de temas -->
+                        <div class="card izq mb-4" data-bs-theme="dark">
+                            <div class="card-body">
+                                <h2 class="fs-5 fw-bold mb-3"><i class="bi bi-tags-fill text-info"></i> Temas frecuentes</h2>
+                                <div class="list-group">
+                                    <a href="#articulo-1" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">Guías de compra <span class="badge text-bg-info rounded-pill">1</span></a>
+                                    <a href="#articulo-2" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">Juegos <span class="badge text-bg-info rounded-pill">1</span></a>
+                                    <a href="#articulo-3" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">Mantenimiento <span class="badge text-bg-info rounded-pill">1</span></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- bloque sobre el equipo -->
+                        <div class="card izq" data-bs-theme="dark">
+                            <div class="card-body">
+                                <h2 class="fs-5 fw-bold mb-3"><i class="bi bi-people-fill text-info"></i> Sobre el equipo</h2>
+                                <img src="img/favicon.png" class="float-start rounded me-3 mb-2" width="64" height="64" alt="Logo de AleGaVR">
+                                <p class="card-text">Somos un equipo apasionado por la realidad virtual. Probamos cada visor antes de recomendarlo y escribimos estas guías para que elijas con confianza.</p>
+                                <a href="nosotros.html" class="btn btn-outline-info btn-sm"><i class="bi bi-arrow-right-circle"></i> Conoce al equipo</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </aside>
+                <!-- arriba termina la barra lateral -->
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="nav-alega py-4">
+        <div class="container text-center">
+            <p>© 2026 AleGaVR — Todos los derechos reservados</p>
+            <a href="index.html" class="btn btn-outline-info btn-sm">Inicio</a>
+            <a href="nosotros.html" class="btn btn-outline-info btn-sm">Nosotros</a>
+            <a href="tienda.html" class="btn btn-outline-info btn-sm">Tienda</a>
+            <a href="contactos.html" class="btn btn-outline-info btn-sm">Contacto</a>
+            <a href="blog.html" class="btn btn-outline-info btn-sm">Blog</a>
+            <a href="noticias.html" class="btn btn-outline-info btn-sm">Noticias</a>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>

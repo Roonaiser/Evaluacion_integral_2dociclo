@@ -1,0 +1,35 @@
+:root {
+    --color-fondo: #0a1128;       
+    --color-superficie: #14213d;  
+    --color-borde: #23395d;       
+    --color-acento: #0dcaf0;      }
+
+body {
+    background-color: var(--color-fondo);
+    color: #ffffff;
+}
+
+.izq {
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: 12px;
+}
+
+.nav-alega {
+    background-color: var(--color-superficie);
+}
+
+.menu-lateral {
+    top: 5rem;
+}
+
+section[id],
+article[id] {
+    scroll-margin-top: 5rem;
+}
+
+.menu-lateral .list-group-item.active {
+    background-color: var(--color-acento);
+    border-color: var(--color-acento);
+    color: var(--color-fondo);
+}

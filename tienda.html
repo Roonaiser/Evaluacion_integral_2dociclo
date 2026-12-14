@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda AleGaVR</title>
+    <link rel="icon" href="img/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!-- abajo iconos, arriba bootsrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg nav-alega sticky-top" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">AleGaVR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- DESDE DONDE INICIA EL NAV, HASTA DONDE TERMINA, REPRESENTA LA BARRA DE NAVEGACION -->
+
+    <main>
+        <!-- abajo empieza el encabezado, con el botón de popover -->
+        <section class="container text-center py-5">
+            <h1 class="text-uppercase fw-bold">Nuestros productos</h1>
+            <p class="lead">Observa los productos que mejorarán tu experiencia.</p>
+            <button type="button" class="btn btn-outline-info btn-sm" data-bs-toggle="popover" data-bs-placement="bottom"
+                data-bs-title="Envíos" data-bs-content="Envío gratis en Lima por compras mayores a S/ 500. Entrega en 24 a 48 horas.">
+                <i class="bi bi-truck"></i> Información de envío
+            </button>
+        </section>
+        <!-- arriba termina el encabezado -->
+
+        <!-- abajo empiezan las pestañas (tabs) -->
+        <section class="container pb-5">
+            <ul class="nav nav-tabs justify-content-center mb-4" id="pestanas-tienda" role="tablist" data-bs-theme="dark">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="visores-tab" data-bs-toggle="tab" data-bs-target="#visores" type="button" role="tab" aria-controls="visores" aria-selected="true"><i class="bi bi-headset-vr"></i> Visores</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="accesorios-tab" data-bs-toggle="tab" data-bs-target="#accesorios" type="button" role="tab" aria-controls="accesorios" aria-selected="false"><i class="bi bi-controller"></i> Accesorios</button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="contenido-tienda">
+
+                <!-- abajo empieza la pestaña visores -->
+                <div class="tab-pane fade show active" id="visores" role="tabpanel" aria-labelledby="visores-tab" tabindex="0">
+                    <h2 class="fs-4 fw-bold mb-4">Visores de realidad virtual</h2>
+                    <div class="row g-4">
+
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card izq h-100" data-bs-theme="dark">
+                                    <img src="img/producto2.webp" class="card-img-top" alt="Mujer usando el visor Alega Lite">
+                                    <div class="card-body d-flex flex-column">
+                                        <h3 class="card-title fs-5 fw-bold">Alega Lite</h3>
+                                        <p class="card-text">La puerta de entrada a la realidad virtual: ligero, cómodo y fácil de usar.</p>
+                                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                                            <span class="fs-5 fw-bold text-info">S/ 899</span>
+                                            <div>
+                                                <button type="button" class="btn btn-info btn-sm" data-bs-toggle="tooltip" data-bs-title="Añadir al carrito"><i class="bi bi-cart-plus"></i></button>
+                                                <button type="button" class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#ficha-lite">Ficha</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- arriba termina la tarjeta uno -->
+
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card izq h-100" data-bs-theme="dark">
+                                    <img src="img/producto1.webp" class="card-img-top" alt="Hombre usando el visor Alega Pro">
+                                    <div class="card-body d-flex flex-column">
+                                        <h3 class="card-title fs-5 fw-bold">Alega Pro</h3>
+                                        <p class="card-text">Nuestro visor más potente, con calidad 8K para quien ama la tecnología.</p>
+                                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                                            <span class="fs-5 fw-bold text-info">S/ 1,899</span>
+                                            <div>
+                                                <button type="button" class="btn btn-info btn-sm" data-bs-toggle="tooltip" data-bs-title="Añadir al carrito"><i class="bi bi-cart-plus"></i></button>
+                                                <button type="button" class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#ficha-pro">Ficha</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- arriba termina la tarjeta dos -->
+
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card izq h-100" data-bs-theme="dark">
+                                    <img src="img/producto3.webp" class="card-img-top" alt="Persona usando el visor Alega Air">
+                                    <div class="card-body d-flex flex-column">
+                                        <h3 class="card-title fs-5 fw-bold">Alega Air</h3>
+                                        <p class="card-text">Diseño inalámbrico y liviano para jugar sin cables ni límites.</p>
+                                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                                            <span class="fs-5 fw-bold text-info">S/ 1,299</span>
+                                            <div>
+                                                <button type="button" class="btn btn-info btn-sm" data-bs-toggle="tooltip" data-bs-title="Añadir al carrito"><i class="bi bi-cart-plus"></i></button>
+                                                <button type="button" class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#ficha-air">Ficha</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- arriba termina la tarjeta tres -->
+                    </div>
+                </div>
+                <!-- arriba termina la pestaña visores -->
+
+                <!-- abajo empieza la pestaña accesorios -->
+                <div class="tab-pane fade" id="accesorios" role="tabpanel" aria-labelledby="accesorios-tab" tabindex="0">
+                    <h2 class="fs-4 fw-bold mb-4">Accesorios</h2>
+                    <div class="row g-4">
+
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card izq h-100" data-bs-theme="dark">
+                                    <img src="img/accesorio1.webp" class="card-img-top" alt="Manos sosteniendo los controles Alega Touch">
+                                    <div class="card-body d-flex flex-column">
+                                        <h3 class="card-title fs-5 fw-bold">Controles Alega Touch</h3>
+                                        <p class="card-text">Par de controles con vibración y seguimiento preciso de movimiento.</p>
+                                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                                            <span class="fs-5 fw-bold text-info">S/ 249</span>
+                                            <div>
+                                                <button type="button" class="btn btn-info btn-sm" data-bs-toggle="tooltip" data-bs-title="Añadir al carrito"><i class="bi bi-cart-plus"></i></button>
+                                                <button type="button" class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#ficha-controles">Ficha</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- arriba termina la tarjeta uno -->
+
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card izq h-100" data-bs-theme="dark">
+                                    <img src="img/accesorio2.webp" class="card-img-top" alt="Visor con la correa ergonómica Alega Comfort">
+                                    <div class="card-body d-flex flex-column">
+                                        <h3 class="card-title fs-5 fw-bold">Correa Alega Comfort</h3>
+                                        <p class="card-text">Correa acolchada que reparte el peso para jugar más tiempo sin molestias.</p>
+                                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                                            <span class="fs-5 fw-bold text-info">S/ 129</span>
+                                            <div>
+                                                <button type="button" class="btn btn-info btn-sm" data-bs-toggle="tooltip" data-bs-title="Añadir al carrito"><i class="bi bi-cart-plus"></i></button>
+                                                <button type="button" class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#ficha-correa">Ficha</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- arriba termina la tarjeta dos -->
+
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="card izq h-100" data-bs-theme="dark">
+                                    <img src="img/accesorio3.webp" class="card-img-top" alt="Dos personas jugando con visores en un salón con luces neón">
+                                    <div class="card-body d-flex flex-column">
+                                        <h3 class="card-title fs-5 fw-bold">Pack Alega Dúo</h3>
+                                        <p class="card-text">Dos visores Alega Lite con controles para compartir la experiencia.</p>
+                                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                                            <span class="fs-5 fw-bold text-info">S/ 1,699</span>
+                                            <div>
+                                                <button type="button" class="btn btn-info btn-sm" data-bs-toggle="tooltip" data-bs-title="Añadir al carrito"><i class="bi bi-cart-plus"></i></button>
+                                                <button type="button" class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#ficha-duo">Ficha</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- arriba termina la tarjeta tres -->
+                    </div>
+                </div>
+                <!-- arriba termina la pestaña accesorios -->
+            </div>
+        </section>
+        <!-- arriba terminan las pestañas (tabs) -->
+
+        <!-- abajo empiezan los modales: una ficha por producto -->
+
+        <div class="modal fade" id="ficha-lite" tabindex="-1" aria-labelledby="titulo-lite" aria-hidden="true" data-bs-theme="dark">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="titulo-lite">Alega Lite</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="img/producto2.webp" class="img-fluid rounded mb-3" alt="Mujer usando el visor Alega Lite">
+                        <p>La puerta de entrada a la realidad virtual: ligero, cómodo y fácil de usar.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2-circle text-info"></i> Resolución 4K</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Batería de 2 horas</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Peso: 450 g</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Ideal para empezar</li>
+                        </ul>
+                        <p class="fs-4 fw-bold text-info mb-0">S/ 899</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="contactos.html" class="btn btn-info"><i class="bi bi-bag-check"></i> Comprar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="ficha-pro" tabindex="-1" aria-labelledby="titulo-pro" aria-hidden="true" data-bs-theme="dark">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="titulo-pro">Alega Pro</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="img/producto1.webp" class="img-fluid rounded mb-3" alt="Hombre usando el visor Alega Pro">
+                        <p>Nuestro visor más potente, con calidad 8K para quien ama la tecnología.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2-circle text-info"></i> Resolución 8K</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Batería de 3 horas</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Peso: 520 g</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Seguimiento de manos</li>
+                        </ul>
+                        <p class="fs-4 fw-bold text-info mb-0">S/ 1,899</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="contactos.html" class="btn btn-info"><i class="bi bi-bag-check"></i> Comprar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="ficha-air" tabindex="-1" aria-labelledby="titulo-air" aria-hidden="true" data-bs-theme="dark">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="titulo-air">Alega Air</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="img/producto3.webp" class="img-fluid rounded mb-3" alt="Persona usando el visor Alega Air">
+                        <p>Diseño inalámbrico y liviano para jugar sin cables ni límites.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2-circle text-info"></i> Resolución 6K</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> 100% inalámbrico</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Peso: 480 g</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Conexión wifi 6</li>
+                        </ul>
+                        <p class="fs-4 fw-bold text-info mb-0">S/ 1,299</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="contactos.html" class="btn btn-info"><i class="bi bi-bag-check"></i> Comprar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="ficha-controles" tabindex="-1" aria-labelledby="titulo-controles" aria-hidden="true" data-bs-theme="dark">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="titulo-controles">Controles Alega Touch</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="img/accesorio1.webp" class="img-fluid rounded mb-3" alt="Manos sosteniendo los controles Alega Touch">
+                        <p>Par de controles con vibración y seguimiento preciso de movimiento.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2-circle text-info"></i> Compatibles con todos los visores Alega</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Vibración háptica</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Batería recargable</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Incluye correas de muñeca</li>
+                        </ul>
+                        <p class="fs-4 fw-bold text-info mb-0">S/ 249</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="contactos.html" class="btn btn-info"><i class="bi bi-bag-check"></i> Comprar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="ficha-correa" tabindex="-1" aria-labelledby="titulo-correa" aria-hidden="true" data-bs-theme="dark">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="titulo-correa">Correa Alega Comfort</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="img/accesorio2.webp" class="img-fluid rounded mb-3" alt="Visor con la correa ergonómica Alega Comfort">
+                        <p>Correa acolchada que reparte el peso para jugar más tiempo sin molestias.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2-circle text-info"></i> Ajuste de una sola mano</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Almohadilla lavable</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Compatible con Lite, Pro y Air</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Peso: 150 g</li>
+                        </ul>
+                        <p class="fs-4 fw-bold text-info mb-0">S/ 129</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="contactos.html" class="btn btn-info"><i class="bi bi-bag-check"></i> Comprar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="ficha-duo" tabindex="-1" aria-labelledby="titulo-duo" aria-hidden="true" data-bs-theme="dark">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="titulo-duo">Pack Alega Dúo</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="img/accesorio3.webp" class="img-fluid rounded mb-3" alt="Dos personas jugando con visores en un salón con luces neón">
+                        <p>Dos visores Alega Lite con controles para compartir la experiencia.</p>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-check2-circle text-info"></i> 2 visores Alega Lite</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> 2 pares de controles Touch</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Juegos multijugador incluidos</li>
+                            <li><i class="bi bi-check2-circle text-info"></i> Ahorra S/ 597</li>
+                        </ul>
+                        <p class="fs-4 fw-bold text-info mb-0">S/ 1,699</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="contactos.html" class="btn btn-info"><i class="bi bi-bag-check"></i> Comprar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- arriba terminan los modales -->
+
+    </main>
+
+    <footer class="nav-alega py-4">
+        <div class="container text-center">
+            <p>© 2026 AleGaVR — Todos los derechos reservados</p>
+            <a href="index.html" class="btn btn-outline-info btn-sm">Inicio</a>
+            <a href="nosotros.html" class="btn btn-outline-info btn-sm">Nosotros</a>
+            <a href="tienda.html" class="btn btn-outline-info btn-sm">Tienda</a>
+            <a href="contactos.html" class="btn btn-outline-info btn-sm">Contacto</a>
+            <a href="blog.html" class="btn btn-outline-info btn-sm">Blog</a>
+            <a href="noticias.html" class="btn btn-outline-info btn-sm">Noticias</a>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+    <!-- este script activa los popovers y los tooltips; sin él no funcionan -->
+    <script>
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+        const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    </script>
+
+</body>
+
+</html>
